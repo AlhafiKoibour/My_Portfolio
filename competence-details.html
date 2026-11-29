@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Découvrez les outils et savoir-faire utilisés dans mes différents domaines de compétences.">
+  <title>Détails des compétences | Alhafi Koïbour</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <nav class="site-nav skill-detail-navbar" aria-label="Navigation principale">
+    <div class="skill-detail-container skill-detail-navbar__content">
+      <a class="navbar-brand" href="index.html#top">Alhafi <span>Koïbour</span></a>
+      <a class="skill-detail-return" href="index.html#competences">← Retour aux compétences</a>
+    </div>
+  </nav>
+
+  <main id="contenu" class="skill-detail-page">
+    <div class="skill-detail-container">
+      <p class="skill-detail-eyebrow">Détails des compétences</p>
+      <article class="skill-detail-card" aria-labelledby="skill-detail-title">
+        <header>
+          <h1 id="skill-detail-title">Détails des compétences</h1>
+          <p id="skill-detail-intro" class="skill-detail-intro">Le contenu de la compétence sélectionnée s'affichera ici.</p>
+          <p id="skill-detail-proof" class="skill-detail-proof" hidden></p>
+        </header>
+        <dl id="skill-detail-list" class="skill-detail-list"></dl>
+        <p id="skill-detail-error" class="skill-detail-error" role="status" hidden></p>
+      </article>
+      <noscript>
+        <p class="skill-detail-error">Activez JavaScript pour afficher les détails de cette compétence.</p>
+      </noscript>
+    </div>
+  </main>
+
+  <script src="competence-details.js" defer></script>
+</body>
+</html>

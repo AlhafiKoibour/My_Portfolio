@@ -1,486 +1,480 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - Alhafi Koïbour</title>
-    <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alhafi Koïbour – Ingénieur Junior en Cybersécurité (SIEM, Réseau, Pentest)</title>
+<meta name="description" content="Ingénieur Junior en Cybersécurité spécialisé en analyse d'alertes SIEM (Splunk), sécurité des réseaux et tests d'intrusion web. Découvrez mes projets et certifications.">
+  <meta name="theme-color" content="#d1e8f6">
+  <meta property="og:title" content="Alhafi Koïbour – Ingénieur Junior en Cybersécurité">
+  <meta property="og:description" content="SIEM (Splunk, Elastic Stack, Wazuh), tests d'intrusion web, sécurité des réseaux. Stage de fin de cycle recherché.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+
+  <!-- Police : une seule famille, chargée avec display=swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-info bg-info fixed-top">
+
+<!-- Scrollspy Bootstrap : remplace l'ancien suivi manuel, sans JS supplémentaire -->
+<body id="top" data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-root-margin="0px 0px -55%" data-bs-smooth-scroll="true" tabindex="0">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg fixed-top site-nav" data-bs-theme="light" aria-label="Navigation principale">
+    <div class="container">
+      <a class="navbar-brand" href="#top">Alhafi <span>Koïbour</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#apropos">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#competences">Compétences</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experiences">Expériences</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projets">Projets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="contenu">
+
+    <!-- À propos -->
+    <section id="apropos" class="section hero-carousel" data-active-slide="0" aria-label="Accueil" aria-roledescription="carrousel">
+      <div class="hero-slide hero-slide--intro is-active" role="group" aria-roledescription="diapositive" aria-label="1 sur 3">
         <div class="container">
-          <a class="navbar-brand" href="#">Alhafi <span>Koïbour</span></a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-              <li class="nav-item"><a class="nav-link active" href="#accueil">Accueil</a></li>
-              <li class="nav-item"><a class="nav-link" href="#apropos">À propos</a></li>
-              <li class="nav-item"><a class="nav-link" href="#competences">Compétences</a></li>
-              <li class="nav-item"><a class="nav-link" href="#projets">Projets</a></li>
-              <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
-              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <div class="row align-items-center g-5">
+            <div class="col-md-7 order-2 order-md-1 about">
+              <h1 id="apropos-titre" class="display-5 fw-bold">Alhafi <span class="text-accent">Koïbour</span></h1>
+              <p class="role">Ingénieur Junior en Cybersécurité</p>
+              <p>Passionné par la défense des systèmes d'information, je combine analyse SIEM, audit de sécurité web et administration réseau pour protéger les données sensibles et les infrastructures critiques.</p>
+              <!-- Placez CV_Alhafi_Koibour.pdf à côté de index.html -->
+              <a href="CV_Alhafi_Koibour.pdf" class="btn btn-cta" download>
+                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Télécharger mon CV (PDF)
+              </a>
+            </div>
+            <div class="col-md-5 order-1 order-md-2">
+              <div class="photo">
+                <img src="images/Profils.jpg" alt="Portrait de Alhafi Koïbour" width="280" height="280" fetchpriority="high">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide hero-slide--visual hero-slide--security" role="group" aria-roledescription="diapositive" aria-label="2 sur 3" aria-hidden="true">
+        <div class="hero-slide__content">
+          <p class="hero-slide__eyebrow">Sécurité &amp; Réseaux</p>
+          <h2 class="hero-slide__title">SOC, SIEM &amp; Pentesting</h2>
+          <p>Surveillance des incidents, analyse des logs et audit de vulnérabilités applicatives.</p>
+          <a class="btn btn-cta" href="#competences">Découvrir</a>
+        </div>
+      </div>
+      <div class="hero-slide hero-slide--visual hero-slide--infrastructure" role="group" aria-roledescription="diapositive" aria-label="3 sur 3" aria-hidden="true">
+        <div class="hero-slide__content">
+          <p class="hero-slide__eyebrow">Infrastructures Critiques</p>
+          <h2 class="hero-slide__title">Sécurité Réseau &amp; Banking IT</h2>
+          <p>Protection des périmètres réseau, segmentation, pare-feu et résilience des systèmes financiers.</p>
+          <a class="btn btn-cta" href="#experiences">Découvrir</a>
+        </div>
+      </div>
+      <div class="hero-controls" role="group" aria-label="Navigation du carrousel">
+        <button class="hero-control" type="button" data-hero-previous aria-label="Diapositive précédente">←</button>
+        <button class="hero-control" type="button" data-hero-next aria-label="Diapositive suivante">→</button>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section id="competences" class="section" aria-labelledby="competences-titre">
+      <div class="container">
+        <h2 id="competences-titre" class="section-title">Compétences</h2>
+        <p class="section-lead">Classées par domaine, avec les outils utilisés et le contexte où je les ai mis en pratique.</p>
+
+        <div class="skills-grid">
+
+          <article class="card-skill">
+            <div class="card-skill__media">
+              <img class="card-skill__image" src="images/SOC_SIEM.png" alt="Analyse d'alertes SIEM sur des écrans" loading="lazy" decoding="async">
+              <div class="card-skill__icon" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            </div>
+            <div class="card-skill__body">
+              <div class="card-head"><h3>SOC et SIEM</h3></div>
+              <p>Surveillance, qualification et classification d'alertes de sécurité, avec rédaction de rapports d'analyse.</p>
+              <p class="proof">Mis en pratique : stage FutureInterns, avec Splunk et Elastic Stack.</p>
+              <a class="skill-more" href="competence-details.html?skill=soc-siem">En savoir plus <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="card-skill">
+            <div class="card-skill__media">
+              <img class="card-skill__image" src="images/Pentest.png" alt="Test de sécurité web en environnement de laboratoire" loading="lazy" decoding="async">
+              <div class="card-skill__icon" aria-hidden="true"><i class="fa-solid fa-bug"></i></div>
+            </div>
+            <div class="card-skill__body">
+              <div class="card-head"><h3>Sécurité web et pentesting</h3></div>
+              <p>Tests d'intrusion web sur les vulnérabilités courantes, avec recommandations de remédiation puis vérification des corrections.</p>
+              <p class="proof">Mis en pratique : stage FutureInterns ; participation à des CTF.</p>
+              <a class="skill-more" href="competence-details.html?skill=pentest">En savoir plus <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="card-skill">
+            <div class="card-skill__media">
+              <img class="card-skill__image" src="images/salle_serveur.png" alt="Technicien devant des équipements réseau" loading="lazy" decoding="async">
+              <div class="card-skill__icon" aria-hidden="true"><i class="fa-solid fa-network-wired"></i></div>
+            </div>
+            <div class="card-skill__body">
+              <div class="card-head"><h3>Sécurité des réseaux et des SI</h3></div>
+              <p>Gestion des comptes et des droits d'accès, règles de filtrage et ACL, sécurisation de points d'accès Wi-Fi.</p>
+              <p class="proof">Mis en pratique : Beta-Tech.</p>
+              <a class="skill-more" href="competence-details.html?skill=reseaux">En savoir plus <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="card-skill">
+            <div class="card-skill__media">
+              <img class="card-skill__image" src="images/web%20dev.jpg" alt="Illustration du développement web" loading="lazy" decoding="async">
+              <div class="card-skill__icon" aria-hidden="true"><i class="fa-solid fa-code"></i></div>
+            </div>
+            <div class="card-skill__body">
+              <div class="card-head"><h3>Développement sécurisé et bases de données</h3></div>
+              <p>Applications web avec chiffrement AES des fichiers stockés et échanges protégés par HTTPS/TLS.</p>
+              <p class="proof">Mis en pratique : portail de gestion de fichiers, FutureInterns.</p>
+              <a class="skill-more" href="competence-details.html?skill=developpement">En savoir plus <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="card-skill">
+            <div class="card-skill__media">
+              <img class="card-skill__image" src="images/R%C3%A9seau_T%C3%A9l%C3%A9coms.jpg" alt="Antennes et réseaux de télécommunications" loading="lazy" decoding="async">
+              <div class="card-skill__icon" aria-hidden="true"><i class="fa-solid fa-satellite-dish"></i></div>
+            </div>
+            <div class="card-skill__body">
+              <div class="card-head"><h3>Administration et télécoms</h3></div>
+              <p>Déploiement, mise en service et supervision de liaisons PTP/PTMP, diagnostic et résolution d'incidents.</p>
+              <p class="proof">Mis en pratique : stage Sahel Télé Internet (STI).</p>
+              <a class="skill-more" href="competence-details.html?skill=telecoms">En savoir plus <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="card-skill">
+            <div class="card-skill__media">
+              <img class="card-skill__image" src="images/Operatuer_IT.jpg" alt="Opérateur informatique devant ses équipements" loading="lazy" decoding="async">
+              <div class="card-skill__icon" aria-hidden="true"><i class="fa-solid fa-users"></i></div>
+            </div>
+            <div class="card-skill__body">
+              <div class="card-head"><h3>Savoir-être</h3></div>
+              <p>Les qualités que j'applique au quotidien dans un contexte de sécurité.</p>
+              <a class="skill-more" href="competence-details.html?skill=savoir-etre">En savoir plus <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Expériences (ordre chronologique inverse) -->
+    <section id="experiences" class="section" aria-labelledby="experiences-titre">
+      <div class="container">
+        <h2 id="experiences-titre" class="section-title">Expériences</h2>
+        <ol class="timeline">
+
+          <li>
+            <h3>Stagiaire Technique et Réseaux</h3>
+            <p class="job-meta">Sahel Télé Internet (STI), Tchad · <time datetime="2026-07">Juillet 2026</time> – <time datetime="2026-10">Octobre 2026</time></p>
+            <ul>
+              <li>Déploiement, dimensionnement et mise en service de liaisons PTP/PTMP (fibre optique, BLR, satellite) et d'équipements radio sans fil.</li>
+              <li>Diagnostic et résolution d'incidents techniques, support opérationnel aux utilisateurs.</li>
+            </ul>
+          </li>
+
+          <li>
+            <h3>Stagiaire Cybersécurité</h3>
+            <p class="job-meta">FutureInterns, à distance (Inde) · <time datetime="2025-12">Décembre 2025</time> – <time datetime="2026-02">Février 2026</time></p>
+            <ul>
+              <li>Surveillance et analyse d'alertes avec Splunk et Elastic Stack ; classification des incidents et rapports d'analyse.</li>
+              <li>Tests d'intrusion web (SQLi, XSS, défauts d'authentification), recommandations de remédiation, puis vérification des corrections.</li>
+              <li>Développement d'un portail de gestion de fichiers avec chiffrement AES des fichiers stockés et échanges sécurisés en HTTPS/TLS.</li>
+            </ul>
+          </li>
+
+          <li>
+            <h3>Formateur en Informatique et Sécurité</h3>
+            <p class="job-meta">Beta-Tech, Cameroun · <time datetime="2022-02">Février 2022</time> – <time datetime="2024-07">Juillet 2024</time></p>
+            <ul>
+              <li>Encadrement de modules en design graphique, maintenance informatique, bureautique et sensibilisation à la sécurité numérique.</li>
+              <li>Configuration et sécurisation de points d'accès Wi-Fi, déploiement d'infrastructures lors d'événements.</li>
+            </ul>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- Projets : une seule grille responsive (plus de doublon desktop/carousel) -->
+    <section id="projets" class="section" aria-labelledby="projets-titre">
+      <div class="container">
+        <h2 id="projets-titre" class="section-title">Projets</h2>
+        <div class="card-grid">
+
+          <article class="project">
+            <img src="images/acceuil.PNG" alt="Capture d'écran du site Mon Portfolio" loading="lazy" width="600" height="375">
+            <div class="project-body">
+              <h3>Mon Portfolio</h3>
+              <p>Mon site web qui décrit mes compétences et mes projets.</p>
+              <a class="btn btn-outline-cta" href="https://github.com/AlhafiKoibour/My_Portfolio" target="_blank" rel="noopener">Voir sur GitHub<span class="visually-hidden"> : Mon Portfolio</span></a>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="images/acceuil.PNG" alt="Capture d'écran de l'application de GRH" loading="lazy" width="600" height="375">
+            <div class="project-body">
+              <h3>Application de GRH</h3>
+              <p>Une application de gestion des employés.</p>
+              <a class="btn btn-outline-cta" href="https://github.com/AlhafiKoibour/Gestion_Emlpoy-s" target="_blank" rel="noopener">Voir sur GitHub<span class="visually-hidden"> : Application de GRH</span></a>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="images/betatech_tablette_capture_HD.png" alt="Capture d'écran de la page d'accueil du site Bêta-Tech" loading="lazy" decoding="async" width="600" height="375">
+            <div class="project-body">
+              <h3>Site vitrine Bêta-Tech</h3>
+              <p>Un site qui présente les formations en informatique et en langues, les services et la vie du centre Bêta-Tech.</p>
+              <a class="btn btn-outline-cta" href="https://alhafikoibour.github.io/Beta_Tech/" target="_blank" rel="noopener noreferrer">Visiter le site<span class="visually-hidden"> Bêta-Tech</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section" aria-labelledby="certifications-titre">
+      <div class="container">
+        <h2 id="certifications-titre" class="section-title">Certifications</h2>
+        <div class="cert-carousel" role="region" aria-label="Défilement automatique des certifications">
+          <div class="cert-grid" data-cert-track>
+            <div class="cert-group" data-cert-group>
+              <article class="cert">
+                <div class="cert__badge" aria-hidden="true"><i class="fa-solid fa-certificate"></i></div>
+                <div class="cert__content">
+                  <h3>Cybersecurity Career Starter</h3>
+                  <p>Hack &amp; Fix</p>
+                </div>
+              </article>
+              <article class="cert">
+                <div class="cert__badge" aria-hidden="true"><img class="cert__image" src="images/In_Cyber_CISCO.png" alt="" loading="lazy" decoding="async"></div>
+                <div class="cert__content">
+                  <h3>Introduction to Cybersecurity</h3>
+                  <p>Cisco</p>
+                  <p><a href="https://www.credly.com/badges/c0c5de4b-90bc-4d40-9596-25fb3a169189/linked_in_profile" target="_blank" rel="noopener noreferrer">Voir le badge sur Credly</a></p>
+                </div>
+              </article>
+              <article class="cert">
+                <div class="cert__badge" aria-hidden="true"><img class="cert__image" src="images/NSE1.png" alt="" loading="lazy" decoding="async"></div>
+                <div class="cert__content">
+                  <h3>Fortinet NSE 1 Certified in Cybersecurity</h3>
+                  <p>Fortinet</p>
+                  <p><a href="https://www.credly.com/badges/739f0f29-4e31-4a0b-96e3-66836d4589cc/linked_in_profile" target="_blank" rel="noopener noreferrer">Voir le badge sur Credly</a></p>
+                </div>
+              </article>
+              <article class="cert">
+                <div class="cert__badge" aria-hidden="true"><img class="cert__image" src="images/NSE2.png" alt="" loading="lazy" decoding="async"></div>
+                <div class="cert__content">
+                  <h3>Fortinet NSE 2 Certified in Cybersecurity</h3>
+                  <p>Fortinet</p>
+                  <p><a href="https://www.credly.com/badges/42dacdd9-6420-43d2-a021-9d05e3449d1b/linked_in_profile" target="_blank" rel="noopener noreferrer">Voir le badge sur Credly</a></p>
+                </div>
+              </article>
+              <article class="cert">
+                <div class="cert__badge" aria-hidden="true"><img class="cert__image" src="images/NSE3.png" alt="" loading="lazy" decoding="async"></div>
+                <div class="cert__content">
+                  <h3>Fortinet NSE 3 Certified in Cybersecurity</h3>
+                  <p>Fortinet</p>
+                  <p><a href="https://www.credly.com/badges/651d4761-1a1c-43e2-859b-15af8cbda5d4/linked_in_profile" target="_blank" rel="noopener noreferrer">Voir le badge sur Credly</a></p>
+                </div>
+              </article>
+              <article class="cert">
+                <div class="cert__badge" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
+                <div class="cert__content">
+                  <h3>FortiGate 7.6 Operator</h3>
+                  <p>Fortinet</p>
+                  <p><a href="https://www.credly.com/badges/482656ba-c0ea-4993-882f-9860828f6501/public_url" target="_blank" rel="noopener noreferrer">Voir le badge sur Credly</a></p>
+                </div>
+              </article>
+              <article class="cert">
+                <div class="cert__badge" aria-hidden="true"><img class="cert__image" src="images/CPMAI.png" alt="" loading="lazy" decoding="async"></div>
+                <div class="cert__content">
+                  <h3>Introduction to Cognitive Project Management in AI (CPMAI)</h3>
+                  <p>Project Management Institute</p>
+                  <p><a href="https://www.credly.com/badges/b47ee33f-6250-4805-9f3d-425866f9ccca/linked_in_profile" target="_blank" rel="noopener noreferrer">Voir le badge sur Credly</a></p>
+                </div>
+              </article>
+              <article class="cert">
+                <div class="cert__badge" aria-hidden="true"><img class="cert__image" src="images/Prompt_Engineering.png" alt="" loading="lazy" decoding="async"></div>
+                <div class="cert__content">
+                  <h3>Talking to AI: Prompt Engineering for Project Managers</h3>
+                  <p>Project Management Institute</p>
+                  <p><a href="https://www.credly.com/badges/6151beed-f7d9-4a6c-8f92-5ef8ad73b2c2/linked_in_profile" target="_blank" rel="noopener noreferrer">Voir le badge sur Credly</a></p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section id="hobbies" class="section" aria-labelledby="hobbies-titre">
+      <div class="container">
+        <h2 id="hobbies-titre" class="section-title">Hobbies et activités</h2>
+        <div class="card-grid">
+          <article class="hobby"><span class="emoji" aria-hidden="true">⚽</span><h3>Football</h3><p>Sport collectif, pratiqué chaque semaine.</p></article>
+          <article class="hobby"><span class="emoji" aria-hidden="true">📚</span><h3>Lecture et veille tech</h3><p>Articles sur les nouvelles technologies et la cybersécurité.</p></article>
+          <article class="hobby"><span class="emoji" aria-hidden="true">🎮</span><h3>Gaming</h3><p>Une façon de découvrir de nouvelles mécaniques créatives.</p></article>
+          <article class="hobby"><span class="emoji" aria-hidden="true">🎵</span><h3>Musique</h3><p>Elle m'aide à rester concentré pendant le codage.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-titre">
+      <div class="container">
+        <h2 id="contact-titre" class="section-title">Contact</h2>
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <ul class="contact-list">
+              <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:alhafikoibour@gmail.com">alhafikoibour@gmail.com</a></li>
+              <li><i class="fa-brands fa-linkedin" aria-hidden="true"></i> <a href="https://www.linkedin.com/in/alhafi-koibour" target="_blank" rel="noopener">linkedin.com/in/alhafi-koibour</a></li>
+              <li><i class="fa-brands fa-facebook" aria-hidden="true"></i> <a href="https://www.facebook.com/Alhafikoibournixon" target="_blank" rel="noopener">facebook.com/Alhafikoibournixon</a></li>
+              <li><i class="fa-brands fa-github" aria-hidden="true"></i> <a href="https://github.com/AlhafiKoibour" target="_blank" rel="noopener">github.com/AlhafiKoibour</a></li>
+              <li><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+23564806864">(+235) 64 80 68 64</a></li>
             </ul>
           </div>
+          <div class="col-lg-7">
+            <!-- Le formulaire ouvre votre messagerie avec le message pré-rempli (voir script.js) -->
+            <form id="contactForm" class="row g-3">
+              <div class="col-md-6">
+                <label for="prenom" class="form-label">Prénom</label>
+                <input id="prenom" name="prenom" type="text" class="form-control" autocomplete="given-name" required>
+              </div>
+              <div class="col-md-6">
+                <label for="nom" class="form-label">Nom</label>
+                <input id="nom" name="nom" type="text" class="form-control" autocomplete="family-name" required>
+              </div>
+              <div class="col-12">
+                <label for="sujet" class="form-label">Sujet</label>
+                <input id="sujet" name="sujet" type="text" class="form-control" required>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" class="form-control" rows="4" required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-cta">Envoyer par e-mail</button>
+              </div>
+            </form>
+          </div>
         </div>
-      </nav>
-      
-    <!-- About Section -->
-   
-<section id="apropos" class="py-5">
-  <div class="container">
-    <h2 class="text-center mt-5 mb-5">À propos</h2>
-    <div class="row align-items-center g-4">
+      </div>
+    </section>
 
-      <!-- Texte + bouton -->
-      <div class="col-md-6 text-md-start text-center">
-        <h3 class="mb-3">Je suis <span class="text-info">Alhafi Koïbour</span></h3>
-        <p>Étudiant en Master en <strong>Cybersécurité</strong> à l'Université de Bamenda. Je m'intéresse particulièrement à la <strong>cryptographie</strong>, la <strong>protection des données</strong> et la <strong>gestion des risques informatiques</strong>. Mon objectif est de concevoir et mettre en place des solutions robustes. Curieux, persévérant et orienté pratique.</p>
-        <a href="CV-Alhafi" class="btn btn-info btn-lg d-block mx-auto mt-4" style="max-width: 320px; color: #fff;">
-          Télécharger mon CV
+  </main>
+
+<footer class="site-footer py-5">
+  <div class="container">
+    <div class="row gy-4 text-start">
+      <!-- Colonne 1 : Présentation & Vision -->
+      <div class="col-12 col-md-4 col-lg-3">
+        <a class="d-inline-flex align-items-center mb-3 text-decoration-none" href="#top">
+          <img src="images/Profile2.png" alt="Portrait de Alhafi Koïbour" class="footer-logo">
+          <span class="h5 mb-0 footer-brand">Alhafi <span>Koïbour</span></span>
         </a>
-      </div>
+        <p class="small text-muted mb-0">
+          Ingénieur en Cybersécurité. Ouvert aux collaborations et opportunités de securités Informatique et Réseaux.
+        </p>
 
-      <!-- Image -->
-      <div class="home-img col-md-6 mt-4 mt-md-0">
-        <div class="img-box">
-          <div class="img-item">
-            <img src="images/Profile2.png" alt="Photo de Alhafi Koïbour">
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-      
-    <!-- Skills Section -->
-
-<section id="competences" class="py-5">
-  <div class="container">
-    <h2 class="text-center mb-5">Mes Compétences</h2>
-
-    <!-- Version Desktop (colonnes) -->
-    <div class="row d-none d-lg-flex">
-      <div class="col-lg-6">
-        <!-- Soft Skills -->
-        <div class="skill-card">
-          <div class="skill-category" >Soft Skills</div>
-          <div class="skill-label" ><span>Gestion de projet</span><span>85%</span></div>
-          <div class="progress-track" ><div class="progress-fill bar-soft" data-width="85%"></div></div>
-          <div class="skill-label" ><span>Résolution de problème</span><span>90%</span></div>
-          <div class="progress-track" ><div class="progress-fill bar-soft" data-width="90%"></div></div>
-          <div class="skill-label" ><span>Travail en équipe</span><span>88%</span></div>
-          <div class="progress-track" ><div class="progress-fill bar-soft" data-width="88%"></div></div>
-          <div class="skill-label" ><span>Communication</span><span>80%</span></div>
-          <div class="progress-track" ><div class="progress-fill bar-soft" data-width="80%"></div></div>
-        </div>
-
-        <!-- Outils & Frameworks -->
-        <div class="skill-card">
-          <div class="skill-category">Outils & Frameworks</div>
-          <div class="skill-label"><span>Flask/ Django / React / bootstrap</span><span>75%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tools" data-width="75%"></div></div>
-          <div class="skill-label"><span>Bases de données (PostgreSQL, MySQL, Access)</span><span>80%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tools" data-width="80%"></div></div>
-          <div class="skill-label"><span>Photoshop / Canva / Illustrator</span><span>70%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tools" data-width="70%"></div></div>
-          <div class="skill-label"><span>Premier pro / After effect</span><span>60%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tools" data-width="60%"></div></div>
-          
-        </div>
-      </div>
-
-      <div class="col-lg-6">
-        <!-- Développement Web -->
-        <div class="skill-card">
-          <div class="skill-category">Développement Web</div>
-          <div class="skill-label"><span>HTML / CSS</span><span>90%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tech" data-width="90%"></div></div>
-          <div class="skill-label"><span>JavaScript</span><span>78%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tech" data-width="78%"></div></div>
-          <div class="skill-label"><span>Java / Python</span><span>72%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tech" data-width="72%"></div></div>
-          <div class="skill-label"><span>Maintenance informatique</span><span>85%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tech" data-width="85%"></div></div>
-        </div>
-
-        <!-- Cybersécurité -->
-        <div class="skill-card">
-          <div class="skill-category">Cybersécurité</div>
-          <div class="skill-label"><span>Protection des données</span><span>78%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-cyber"  data-width="78%"></div></div>
-          <div class="skill-label"><span>Gestion des risques informatiques</span><span>80%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-cyber" data-width="80%"></div></div>
-          <div class="skill-label"><span>Analyse de vulnérabilités</span><span>70%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-cyber" data-width="70%"></div></div>
-          <div class="skill-label"><span>Sécurité réseau (pare-feu, VPN)</span><span>75%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-cyber" data-width="75%"></div></div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Version Mobile (carousel) -->
-    <div id="skillsCarousel" class="carousel slide d-lg-none" data-bs-ride="carousel">
-      <div class="carousel-inner">
-        <div class="carousel-item active">
-          <div class="skill-card">
-            <div class="skill-category">Soft Skills</div>
-            <!-- contenu Soft Skills -->
-             <div class="skill-label"><span>Gestion de projet</span><span>85%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-soft" data-width="85%"></div></div>
-          <div class="skill-label"><span>Résolution de problème</span><span>90%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-soft" data-width="90%"></div></div>
-          <div class="skill-label"><span>Travail en équipe</span><span>88%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-soft" data-width="88%"></div></div>
-          <div class="skill-label"><span>Communication</span><span>80%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-soft" data-width="80%"></div></div>
-          </div>
-        </div>
-        <div class="carousel-item">
-          <div class="skill-card">
-            <div class="skill-category">Outils & Frameworks</div>
-            <!-- contenu Outils -->
-             <div class="skill-label"><span>Flask / Django / React / bootstrap</span><span>75%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tools" data-width="75%"></div></div>
-          <div class="skill-label"><span>Bases de données (PostgreSQL, MySQL, Access)</span><span>80%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tools" data-width="80%"></div></div>
-          <div class="skill-label"><span>Photoshop / Canva / Illustrator</span><span>70%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tools" data-width="60%"></div></div>
-          <div class="skill-label"><span>Premier pro / After effect</span><span>60%</span></div>
-      
-          <div class="progress-track"><div class="progress-fill bar-tools" data-width="85%"></div></div>
-          </div>
-        </div>
-        <div class="carousel-item">
-          <div class="skill-card">
-            <div class="skill-category">Développement Web</div>
-            <!-- contenu Web -->
-              <div class="skill-label"><span>HTML / CSS</span><span>90%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tech" data-width="90%"></div></div>
-          <div class="skill-label"><span>JavaScript</span><span>78%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tech" data-width="78%"></div></div>
-          <div class="skill-label"><span>Java / Python</span><span>72%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tech" data-width="72%"></div></div>
-          <div class="skill-label"><span>Maintenance informatique</span><span>85%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-tech" data-width="85%"></div></div>
-          </div>
-        </div>
-        <div class="carousel-item">
-          <div class="skill-card">
-            <div class="skill-category">Cybersécurité</div>
-            <!-- contenu Cyber -->
-          <div class="skill-label"><span>Protection des données</span><span>78%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-cyber" data-width="78%"></div></div>
-          <div class="skill-label"><span>Gestion des risques informatiques</span><span>80%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-cyber" data-width="80%"></div></div>
-          <div class="skill-label"><span>Analyse de vulnérabilités</span><span>70%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-cyber" data-width="70%"></div></div>
-          <div class="skill-label"><span>Sécurité réseau (pare-feu, VPN)</span><span>75%</span></div>
-          <div class="progress-track"><div class="progress-fill bar-cyber" data-width="75%"></div></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Contrôles -->
-      <button class="carousel-control-prev" type="button" data-bs-target="#skillsCarousel" data-bs-slide="prev">
-        <span class="carousel-control-prev-icon"></span>
-      </button>
-      <button class="carousel-control-next" type="button" data-bs-target="#skillsCarousel" data-bs-slide="next">
-        <span class="carousel-control-next-icon"></span>
-      </button>
-    </div>
-  </div>
-</section>
-
-    <!-- Projects Section -->
-    
-<section id="projets" class="py-5">
-  <div class="container">
-    <h2 class="text-center mb-4">Mes Projets</h2>
-
-    <!-- DESKTOP : grille 4 colonnes (md+) -->
-    <div class="row d-none d-md-flex">
-
-      <!-- Projet 1 -->
-      <div class="col-md-3 mb-4">
-        <div class="projet-card">
-          <img src="images/acceuil.PNG" alt="Mini-jeu Interactif">
-          <div class="overlay">
-            <h5>Mon Portfolio</h5>
-            <p>Mon site web qui decrit mes competences et mes projets</p>
-            <a href="https://github.com/AlhafiKoibour/My_Portfolio" class="btn btn-info btn-lg">Voir</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Projet 2 -->
-      <div class="col-md-3 mb-4">
-        <div class="projet-card">
-          <img src="images/acceuil.PNG" alt="Site E-commerce">
-          <div class="overlay">
-            <h5>Application de GRH</h5>
-            <p>Une application de gestion des employés.</p>
-            <a href="https://github.com/AlhafiKoibour/Gestion_Emlpoy-s" class="btn btn-info btn-lg">Voir</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Projet 3 -->
-      <div class="col-md-3 mb-4">
-        <div class="projet-card">
-          <img src="images/acceuil.PNG" alt="Application Météo">
-          <div class="overlay">
-            <h5>Application Météo</h5>
-            <p>Une application météo utilisant une API pour afficher les prévisions en temps réel.</p>
-            <a href="#" class="btn btn-info btn-lg">Voir</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Projet 4 -->
-      <div class="col-md-3 mb-4">
-        <div class="projet-card">
-          <img src="images/acceuil.PNG" alt="Gestion de Déchets">
-          <div class="overlay">
-            <h5>Gestion de Déchets</h5>
-            <p>Un site qui gère les Déchets dans une ville.</p>
-            <a href="#" class="btn btn-info btn-lg">Voir</a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-    <!-- /desktop -->
-
-
-    <!-- MOBILE : carousel (< md) -->
-    <div id="projetsCarousel" class="carousel slide d-md-none" data-bs-ride="carousel">
-
-      <!-- Indicateurs -->
-      <div class="carousel-indicators">
-        <button type="button" data-bs-target="#projetsCarousel" data-bs-slide-to="0" class="active"></button>
-        <button type="button" data-bs-target="#projetsCarousel" data-bs-slide-to="1"></button>
-        <button type="button" data-bs-target="#projetsCarousel" data-bs-slide-to="2"></button>
-        <button type="button" data-bs-target="#projetsCarousel" data-bs-slide-to="3"></button>
-      </div>
-
-      <div class="carousel-inner pb-5">
-
-        <!-- Slide 1 -->
-        <div class="carousel-item active px-2">
-          <div class="projet-card">
-            <img src="images/acceuil.PNG" alt="Mini-jeu Interactif">
-            <div class="overlay">
-              <h5>Mon Portfolio</h5>
-              <p>Mon site web qui decrit mes competences et mes projets</p>
-              <a href="https://github.com/AlhafiKoibour/My_Portfolio" class="btn btn-info btn-lg">Voir</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Slide 2 -->
-        <div class="carousel-item px-2">
-          <div class="projet-card">
-            <img src="images/acceuil.PNG" alt="Site E-commerce">
-            <div class="overlay">
-              <h5>Application de GRH</h5>
-              <p>Une application de gestion des employés.</p>
-              <a href="https://github.com/AlhafiKoibour/Gestion_Emlpoy-s" class="btn btn-info btn-lg">Voir</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Slide 3 -->
-        <div class="carousel-item px-2">
-          <div class="projet-card">
-            <img src="images/acceuil.PNG" alt="Application Météo">
-            <div class="overlay">
-              <h5>Application Météo</h5>
-              <p>Une application météo utilisant une API pour afficher les prévisions en temps réel.</p>
-              <a href="#" class="btn btn-info btn-lg">Voir</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Slide 4 -->
-        <div class="carousel-item px-2">
-          <div class="projet-card">
-            <img src="images/acceuil.PNG" alt="Gestion de Déchets">
-            <div class="overlay">
-              <h5>Gestion de Déchets</h5>
-              <p>Un site qui gère les Déchets dans une ville.</p>
-              <a href="#" class="btn btn-info btn-lg">Voir</a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Contrôles précédent / suivant -->
-      <button class="carousel-control-prev" type="button" data-bs-target="#projetsCarousel" data-bs-slide="prev">
-        <span class="carousel-control-prev-icon"></span>
-      </button>
-      <button class="carousel-control-next" type="button" data-bs-target="#projetsCarousel" data-bs-slide="next">
-        <span class="carousel-control-next-icon"></span>
-      </button>
-
-    </div>
-    <!-- /carousel -->
-
-  </div>
-</section>
-
-      
-      
-
-    <!-- Hobbies Section -->
-    
-<section id="hobbies" class="py-5">
-  <div class="container">
-    <h2 class="text-center mb-4">Hobbies & Activités</h2>
-
-    <!-- DESKTOP : grille 4 col (md+) -->
-    <div class="row text-center d-none d-md-flex">
-
-      <div class="col-md-3 mb-4">
-        <div class="hobby-card">
-          <div class="emoji">⚽</div>
-          <h5>Football</h5>
-          <p>Passionné de sport collectif, je joue au football chaque semaine.</p>
-        </div>
-      </div>
-
-      <div class="col-md-3 mb-4">
-        <div class="hobby-card">
-          <div class="emoji">📚</div>
-          <h5>Lecture Tech</h5>
-          <p>J'adore lire des articles sur les nouvelles technologies et le développement web.</p>
-        </div>
-      </div>
-
-      <div class="col-md-3 mb-4">
-        <div class="hobby-card">
-          <div class="emoji">🎮</div>
-          <h5>Gaming</h5>
-          <p>Les jeux vidéo me permettent de découvrir de nouvelles mécaniques créatives.</p>
-        </div>
-      </div>
-
-      <div class="col-md-3 mb-4">
-        <div class="hobby-card">
-          <div class="emoji">🎵</div>
-          <h5>Musique</h5>
-          <p>La musique m'inspire et m'aide à rester concentré pendant le codage.</p>
-        </div>
-      </div>
-
-    </div>
-    <!-- /desktop -->
-
-
-    <!-- MOBILE : carousel (< md) -->
-    <div id="hobbiesCarousel" class="carousel slide d-md-none" data-bs-ride="false">
-
-      <div class="carousel-indicators">
-        <button type="button" data-bs-target="#hobbiesCarousel" data-bs-slide-to="0" class="active"></button>
-        <button type="button" data-bs-target="#hobbiesCarousel" data-bs-slide-to="1"></button>
-        <button type="button" data-bs-target="#hobbiesCarousel" data-bs-slide-to="2"></button>
-        <button type="button" data-bs-target="#hobbiesCarousel" data-bs-slide-to="3"></button>
-      </div>
-
-      <div class="carousel-inner pb-5">
-
-        <div class="carousel-item active px-4">
-          <div class="hobby-card">
-            <div class="emoji">⚽</div>
-            <h5>Football</h5>
-            <p>Passionné de sport collectif, je joue au football chaque semaine.</p>
-          </div>
-        </div>
-
-        <div class="carousel-item px-4">
-          <div class="hobby-card">
-            <div class="emoji">📚</div>
-            <h5>Lecture Tech</h5>
-            <p>J'adore lire des articles sur les nouvelles technologies et le développement web.</p>
-          </div>
-        </div>
-
-        <div class="carousel-item px-4">
-          <div class="hobby-card">
-            <div class="emoji">🎮</div>
-            <h5>Gaming</h5>
-            <p>Les jeux vidéo me permettent de découvrir de nouvelles mécaniques créatives.</p>
-          </div>
-        </div>
-
-        <div class="carousel-item px-4">
-          <div class="hobby-card">
-            <div class="emoji">🎵</div>
-            <h5>Musique</h5>
-            <p>La musique m'inspire et m'aide à rester concentré pendant le codage.</p>
-          </div>
-        </div>
-
-      </div>
-
-      <button class="carousel-control-prev" type="button" data-bs-target="#hobbiesCarousel" data-bs-slide="prev">
-        <span class="carousel-control-prev-icon"></span>
-      </button>
-      <button class="carousel-control-next" type="button" data-bs-target="#hobbiesCarousel" data-bs-slide="next">
-        <span class="carousel-control-next-icon"></span>
-      </button>
-
-    </div>
-    <!-- /carousel -->
-
-  </div>
-</section>
-      
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-5 bg-light">
-        <div class="container">
-          <h2 class="text-center mb-4 text-body">Contact</h2>
-          <form class="row g-3">
-            <div class="col-md-6">
-              <input type="text" class="form-control" placeholder="Votre prénom" required>
-            </div>
-            <div class="col-md-6">
-              <input type="text" class="form-control" placeholder="Votre nom" required>
-            </div>
-            <div class="col-12">
-              <input type="text" class="form-control" placeholder="Votre sujet" required>
-            </div>
-            <div class="col-12">
-              <textarea class="form-control" rows="4" placeholder="Votre message..." required></textarea>
-            </div>
-            <div class="col-12 text-center">
-              <button type="submit" class=" send btn btn-info">Envoyer</button>
-            </div>
-          </form>
-        </div>
-      </section>
-      
-
-    <!-- Footer -->
-    <footer class="bg-info text-white text-center py-3">
-        <p>Tous droits réservés - 2026 © Alhafi Koïbour</p>
-        <div class="social-links">
-          <a href="https://wa.me/23564806864" class="btn-flottant" target="_blank">
-            <i class="fab fa-whatsapp"></i>
+        <div class="mt-3 d-flex gap-2">
+          <a class="social-btn" href="https://www.linkedin.com/in/alhafi-koibour" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a class="social-btn" href="https://github.com/AlhafiKoibour" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+          <a class="social-btn" href="mailto:alhafikoibour@gmail.com" aria-label="E-mail">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </a>
+          <a class="social-btn" href="https://wa.me/23564806864" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
           </a>
         </div>
-      </footer>
-      
+      </div>
 
-    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
-    <script src="script.js"></script>
+      <!-- Colonne 2 : Liens Rapides -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <h6 class="footer-title">Liens Rapides</h6>
+        <ul class="list-unstyled footer-links mb-0">
+          <li><a href="#top">Accueil</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#experiences">Expériences</a></li>
+          <li><a href="#projets">Projets</a></li>
+        </ul>
+      </div>
+
+      <!-- Colonne 3 : Domaines & Vision -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <h6 class="footer-title">Domaines &amp; Vision</h6>
+        <ul class="list-unstyled footer-links mb-0">
+          <li><a href="#competences">SOC &amp; Supervision SIEM</a></li>
+          <li><a href="#competences">Pentest Web &amp; Sécurité Réseau</a></li>
+          <li><a href="#competences">Conformité ISO 27001 &amp; PCI DSS</a></li>
+          <li><a href="CV_Alhafi_Koibour.pdf" download>Télécharger mon CV (PDF)</a></li>
+        </ul>
+      </div>
+
+      <!-- Colonne 4 : Contact -->
+      <div class="col-12 col-md-12 col-lg-3">
+        <h6 class="footer-title">Contact</h6>
+        <ul class="list-unstyled mb-0 contact-list">
+          <li class="mb-2">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <span>Bamenda, Cameroun</span>
+          </li>
+          <li class="mb-2">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            <a href="tel:+23564806864">(+235) 64 80 68 64</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            <a href="mailto:alhafikoibour@gmail.com">alhafikoibour@gmail.com</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-copyright text-center mt-4 pt-3">
+      © 2026 Alhafikoibour. Tous droits réservés.
+    </div>
+  </div>
+</footer>
+
+
+  <!-- Bouton WhatsApp flottant, sorti du footer -->
+  <a href="https://wa.me/23564806864" class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
