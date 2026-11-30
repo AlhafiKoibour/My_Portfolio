@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title description">
+  <title id="title">Maquette du portfolio d'Alhafi Koïbour</title>
+  <desc id="description">Aperçu de la page d'accueil dans une fenêtre de navigateur, avec une présentation en cybersécurité et un portrait.</desc>
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102b4c"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c8102e"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#9cc8ec" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="window">
+      <rect x="32" y="24" width="1136" height="702" rx="24"/>
+    </clipPath>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#12243a" flood-opacity=".22"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="750" fill="#d1e8f6"/>
+  <rect x="32" y="24" width="1136" height="702" rx="24" fill="#ffffff" filter="url(#shadow)"/>
+  <g clip-path="url(#window)">
+    <rect x="32" y="24" width="1136" height="52" fill="#f3f6fa"/>
+    <circle cx="62" cy="50" r="7" fill="#e87979"/>
+    <circle cx="86" cy="50" r="7" fill="#e8bb64"/>
+    <circle cx="110" cy="50" r="7" fill="#73bb8a"/>
+    <rect x="368" y="36" width="464" height="28" rx="14" fill="#ffffff" stroke="#dce4ec"/>
+    <circle cx="390" cy="50" r="4" fill="#4b9b68"/>
+    <text x="402" y="55" fill="#687184" font-family="Arial, sans-serif" font-size="13">alhafikoibour.github.io/My_Portfolio</text>
+
+    <rect x="32" y="76" width="1136" height="69" fill="#ffffff"/>
+    <text x="80" y="119" fill="#17182f" font-family="Arial, sans-serif" font-size="23" font-weight="700">Alhafi</text>
+    <text x="147" y="119" fill="#c8102e" font-family="Arial, sans-serif" font-size="23" font-weight="700">Koïbour</text>
+    <text x="565" y="116" fill="#41465a" font-family="Arial, sans-serif" font-size="14">À propos</text>
+    <text x="670" y="116" fill="#41465a" font-family="Arial, sans-serif" font-size="14">Compétences</text>
+    <text x="800" y="116" fill="#41465a" font-family="Arial, sans-serif" font-size="14">Certifications</text>
+    <text x="940" y="116" fill="#41465a" font-family="Arial, sans-serif" font-size="14">Projets</text>
+    <text x="1020" y="116" fill="#41465a" font-family="Arial, sans-serif" font-size="14">Contact</text>
+
+    <rect x="32" y="145" width="1136" height="581" fill="url(#hero)"/>
+    <rect x="32" y="145" width="1136" height="581" fill="url(#grid)"/>
+    <circle cx="930" cy="430" r="250" fill="#1e5d91" opacity=".16"/>
+    <path d="M600 145v581M32 565h1136" stroke="#86b9e4" stroke-opacity=".08"/>
+
+    <text x="104" y="267" fill="#ff8291" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">PORTFOLIO · CYBERSÉCURITÉ</text>
+    <text x="104" y="342" fill="#ffffff" font-family="Arial, sans-serif" font-size="62" font-weight="700">Alhafi</text>
+    <text x="295" y="342" fill="#ff5368" font-family="Arial, sans-serif" font-size="62" font-weight="700">Koïbour</text>
+    <text x="104" y="390" fill="#ffffff" font-family="Arial, sans-serif" font-size="25">Ingénieur Junior en Cybersécurité</text>
+    <text x="104" y="435" fill="#e7eef7" font-family="Arial, sans-serif" font-size="17">Passionné par la défense des systèmes d'information,</text>
+    <text x="104" y="462" fill="#e7eef7" font-family="Arial, sans-serif" font-size="17">l'analyse SIEM, la sécurité web et les réseaux.</text>
+
+    <rect x="104" y="503" width="218" height="52" rx="9" fill="#c8102e"/>
+    <text x="128" y="536" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Découvrir mon profil</text>
+    <rect x="338" y="503" width="176" height="52" rx="9" fill="none" stroke="#ffffff" stroke-opacity=".8" stroke-width="2"/>
+    <text x="361" y="536" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Voir mes projets</text>
+
+    <rect x="104" y="585" width="122" height="34" rx="17" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".3"/>
+    <text x="124" y="607" fill="#ffffff" font-family="Arial, sans-serif" font-size="13">SOC / SIEM</text>
+    <rect x="238" y="585" width="104" height="34" rx="17" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".3"/>
+    <text x="257" y="607" fill="#ffffff" font-family="Arial, sans-serif" font-size="13">Réseaux</text>
+    <rect x="354" y="585" width="116" height="34" rx="17" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".3"/>
+    <text x="373" y="607" fill="#ffffff" font-family="Arial, sans-serif" font-size="13">Pentesting</text>
+
+    <circle cx="934" cy="425" r="145" fill="url(#ring)"/>
+    <circle cx="934" cy="425" r="134" fill="#ffffff"/>
+    <circle cx="934" cy="425" r="127" fill="#102b4c"/>
+    <text x="934" y="450" fill="#ffffff" font-family="Arial, sans-serif" font-size="68" font-weight="700" text-anchor="middle">AK</text>
+  </g>
+</svg>
