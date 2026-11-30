@@ -318,11 +318,15 @@ a:hover { color: var(--accent-hover); }
 .hero-slide--security {
   --hero-copy-color: #fff;
   --hero-copy-shadow: 0 2px 6px rgba(0, 0, 0, .95);
-  background-image: url("images/Pentest.webp");
 }
 .hero-slide--infrastructure {
   --hero-copy-color: #fff;
   --hero-copy-shadow: 0 2px 6px rgba(0, 0, 0, .95);
+}
+.hero-carousel[data-active-slide="1"] .hero-slide--security {
+  background-image: url("images/Pentest.webp");
+}
+.hero-carousel[data-active-slide="2"] .hero-slide--infrastructure {
   background-image: url("images/alhafikoibourhub_sensibilisation_cybersecurite.webp");
 }
 .hero-slide__content {
