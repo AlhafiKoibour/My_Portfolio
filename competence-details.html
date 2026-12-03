@@ -3,8 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Découvrez les outils et savoir-faire utilisés dans mes différents domaines de compétences.">
   <title>Détails des compétences | Alhafi Koïbour</title>
+  <meta name="description" content="Outils et savoir-faire utilisés par Alhafi Koïbour : SOC et SIEM, pentest web, sécurité réseau, développement sécurisé, télécoms et savoir-être.">
+  <link rel="canonical" href="https://alhafikoibour.com/competence-details.html">
+
+  <meta property="og:title" content="Détails des compétences — Alhafi Koïbour">
+  <meta property="og:description" content="SOC et SIEM, pentest web, sécurité réseau, développement sécurisé, télécoms et savoir-être.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://alhafikoibour.com/competence-details.html">
+  <meta property="og:image" content="https://alhafikoibour.com/images/Profils.webp">
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,15 +32,24 @@
       <article class="skill-detail-card" aria-labelledby="skill-detail-title">
         <header>
           <h1 id="skill-detail-title">Détails des compétences</h1>
-          <p id="skill-detail-intro" class="skill-detail-intro">Le contenu de la compétence sélectionnée s'affichera ici.</p>
+          <p id="skill-detail-intro" class="skill-detail-intro">Choisissez une compétence dans la liste ci-dessous.</p>
           <p id="skill-detail-proof" class="skill-detail-proof" hidden></p>
         </header>
         <dl id="skill-detail-list" class="skill-detail-list"></dl>
         <p id="skill-detail-error" class="skill-detail-error" role="status" hidden></p>
       </article>
-      <noscript>
-        <p class="skill-detail-error">Activez JavaScript pour afficher les détails de cette compétence.</p>
-      </noscript>
+
+      <section class="skill-detail-more" aria-labelledby="skill-detail-more-title">
+        <h2 id="skill-detail-more-title">Toutes les compétences</h2>
+        <ul>
+          <li><a href="competence-details.html?skill=soc-siem">SOC et SIEM</a> — Splunk, Elastic Stack, Wazuh</li>
+          <li><a href="competence-details.html?skill=pentest">Sécurité web et pentesting</a> — SQLi, XSS, authentification, remédiation, CTF</li>
+          <li><a href="competence-details.html?skill=reseaux">Sécurité des réseaux et des SI</a> — droits d’accès, filtrage et ACL, sécurisation Wi-Fi</li>
+          <li><a href="competence-details.html?skill=developpement">Développement sécurisé et bases de données</a> — Python, Django, Flask, JavaScript, PostgreSQL, AES, HTTPS/TLS</li>
+          <li><a href="competence-details.html?skill=telecoms">Administration et télécoms</a> — fibre optique, BLR, satellite, CnMaestro, UNMS, PRTG</li>
+          <li><a href="competence-details.html?skill=savoir-etre">Savoir-être</a> — analyse, intégrité, communication, adaptation</li>
+        </ul>
+      </section>
     </div>
   </main>
 
